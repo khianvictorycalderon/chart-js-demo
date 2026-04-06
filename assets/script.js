@@ -93,3 +93,16 @@ new Chart(document.getElementById("scatterChart"), {
   },
   options: baseOptions,
 });
+
+// BUBBLE
+new Chart(document.getElementById("bubbleChart"), {
+  type: "bubble",
+  data: {
+    datasets: [{
+      label: "Fruits",
+      data: VALUES.map((v, i) => ({ x: i + 1, y: v, r: v * 5 })),
+      backgroundColor: "#ef4444",
+    }],
+  },
+  options: baseOptions,
+});
