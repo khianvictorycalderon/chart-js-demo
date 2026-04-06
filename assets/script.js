@@ -19,3 +19,13 @@ new Chart(document.getElementById("barChart"), {
   },
   options: baseOptions,
 });
+
+// PIE
+new Chart(document.getElementById("pieChart"), {
+  type: "pie",
+  data: {
+    labels: LABELS,
+    datasets: [{ data: VALUES, backgroundColor: COLORS }],
+  },
+  options: baseOptions,
+});
