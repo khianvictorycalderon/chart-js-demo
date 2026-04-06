@@ -55,3 +55,18 @@ new Chart(document.getElementById("lineChart"), {
   },
   options: baseOptions,
 });
+
+// RADAR
+new Chart(document.getElementById("radarChart"), {
+  type: "radar",
+  data: {
+    labels: LABELS,
+    datasets: [{
+      label: "Fruits",
+      data: VALUES,
+      backgroundColor: "rgba(59,130,246,0.2)",
+      borderColor: "#3b82f6",
+    }],
+  },
+  options: baseOptions,
+});
