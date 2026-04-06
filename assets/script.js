@@ -29,3 +29,13 @@ new Chart(document.getElementById("pieChart"), {
   },
   options: baseOptions,
 });
+
+// DOUGHNUT
+new Chart(document.getElementById("doughnutChart"), {
+  type: "doughnut",
+  data: {
+    labels: LABELS,
+    datasets: [{ data: VALUES, backgroundColor: COLORS }],
+  },
+  options: baseOptions,
+});
