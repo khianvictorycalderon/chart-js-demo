@@ -70,3 +70,26 @@ new Chart(document.getElementById("radarChart"), {
   },
   options: baseOptions,
 });
+
+// POLAR AREA
+new Chart(document.getElementById("polarChart"), {
+  type: "polarArea",
+  data: {
+    labels: LABELS,
+    datasets: [{ data: VALUES, backgroundColor: COLORS }],
+  },
+  options: baseOptions,
+});
+
+// SCATTER
+new Chart(document.getElementById("scatterChart"), {
+  type: "scatter",
+  data: {
+    datasets: [{
+      label: "Fruits",
+      data: VALUES.map((v, i) => ({ x: i + 1, y: v })),
+      backgroundColor: "#3b82f6",
+    }],
+  },
+  options: baseOptions,
+});
