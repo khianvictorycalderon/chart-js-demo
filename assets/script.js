@@ -39,3 +39,19 @@ new Chart(document.getElementById("doughnutChart"), {
   },
   options: baseOptions,
 });
+
+// LINE
+new Chart(document.getElementById("lineChart"), {
+  type: "line",
+  data: {
+    labels: LABELS,
+    datasets: [{
+      label: "Fruits",
+      data: VALUES,
+      borderColor: "#3b82f6",
+      backgroundColor: "#93c5fd",
+      fill: true
+    }],
+  },
+  options: baseOptions,
+});
